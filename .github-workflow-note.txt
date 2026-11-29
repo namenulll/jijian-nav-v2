@@ -1,0 +1,1 @@
+GitHub Pages 不适合运行本项目的管理员 API。推荐 GitHub 存源码 + Cloudflare Workers 运行前后端。不要将此项目直接发布到 GitHub Pages，否则 /api 接口无法工作。

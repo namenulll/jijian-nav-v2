@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "jijian-nav-v2",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-30",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "jijian-nav-db",
+      "database_id": "76f2734d-1095-45f2-84a6-dc67429fa7f7",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "kv_namespaces": [
+    { "binding": "CACHE", "id": "2214bae58beb4dc1ad504e665a7292e9" }
+  ]
+}
